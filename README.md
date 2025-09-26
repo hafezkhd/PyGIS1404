@@ -1,2 +1,2 @@
 # PyGIS1404
-Using Pythin with GIS Course with Dr. Tayyebi
+Using Python with GIS Course with Dr. Tayyebi
